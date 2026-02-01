@@ -1,0 +1,17 @@
+Esta carpeta contiene las capas de CartoCiudad por provincia que se suministran a través del Centro de Descargas del Centro Nacional de Información Geográfica.
+Cada fichero contiene una base de datos Cartociudad en formato GeoPackage (www.geopackage.org)
+Su sistema de referencia es EPSG:4258-ETRS89 para la península e Islas Baleares y EPSG:4081-REGCAN95 para las Islas Canarias
+
+Nomenclatura de los ficheros almacenados en CARTOCIUDAD_CALLEJERO_PROVINCIA.zip:
+
+CARTOCIUDAD_CALLEJERO_PROVINCIA.zip
+
+Base de datos nombre_provincia.gpkg 
+Esta base de datos tiene diferentes tablas:
+	
+	- portalpk_publi: representación puntual de los portales y puntos kilométricos sobre la red viaria procedentes de diferentes fuentes de nivel nacional, regional y local. A estos elementos se les ha asignado los municipios, provincias, comunidades autónomas, entidades de población y códigos postales a los que pertenecen. Más información sobre la fuente de datos:
+	https://www.idee.es/resources/documentos/Cartociudad/Fuentes_direcciones.pdf
+. Geometría puntual.
+
+	- manzana: representación superficial de las manzanas catastrales procedentes de la Dirección General de Catastro, de la Comunidad Foral de Navarra y del Gobierno del País Vasco.
+
